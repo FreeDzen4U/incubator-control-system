@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / редактори
+.vscode/
+.idea/
+
+# System
+.DS_Store
+
+# Build / logs
+dist/
+build/
+*.log
+
+# Локальна база даних
+*.db
+
+# Тестові та тимчасові скрипти
+test_*.py
+*_test.py
+append_one_day_anomalies.py
+collector.py
+
+# (опційно) разові скрипти ініціалізації
+init_*.py
